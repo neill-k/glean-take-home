@@ -1,0 +1,18 @@
+[project]
+name = "mcp-server"
+version = "0.1.0"
+description = "FastMCP bootstrap for Glean integration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp>=2.10.3",
+  "glean-api-client>=0.10.0",
+  "python-dotenv>=1.0.1"
+]
+
+[project.scripts]
+mcp-server = "mcp_server.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
