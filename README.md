@@ -7,8 +7,8 @@ Bare-minimum scaffold for:
 
 ## Requirements
 
-- Node.js 18+
-- pnpm 9+
+- Node.js 22+
+- pnpm 10+
 - Python 3.11+
 - uv
 
