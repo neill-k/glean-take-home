@@ -1,7 +1,5 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
-/node_modules
+**/node_modules/
 /.pnp
 .pnp.js
 
@@ -9,11 +7,16 @@
 /coverage
 
 # next.js
-/.next/
+**/.next/
 /out/
 
 # production
 /build
+
+# python
+**/__pycache__/
+**/*.pyc
+**/.venv/
 
 # misc
 .DS_Store
