@@ -1,58 +1,37 @@
-# Glean Take-Home Monorepo Bootstrap
+# Glean MCP Server
 
-Bare-minimum scaffold for:
+Standalone FastMCP server package for the Glean take-home exercise.
 
-- `apps/web`: TypeScript web chatbot shell (pnpm workspace)
-- `services/mcp-server`: Python FastMCP server shell (uv-managed)
+This repository intentionally contains only the Python MCP server. The earlier web app scaffold and monorepo wiring have been removed so the package is easier to run, review, and extend.
 
-## Requirements
+## Quickstart
 
-- Node.js 22+
-- pnpm 10+
-- Python 3.11+
-- uv
+1. Copy the example environment file and add your credentials.
 
-## Environment Variables
+   ```bash
+   cp .env.example .env
+   ```
 
-Copy and fill in values:
+2. Install dependencies.
 
-```bash
-cp .env.example .env
-```
+   ```bash
+   uv sync
+   ```
 
-Required variables:
+3. Start the server.
+
+   ```bash
+   uv run glean-mcp-server
+   ```
+
+## Required Environment Variables
 
 - `GLEAN_INDEXING_TOKEN`
 - `GLEAN_SEARCH_TOKEN`
 - `GLEAN_CLIENT_TOKEN`
 
-## Local Development
+## Docs
 
-### Install dependencies
-
-```bash
-pnpm install
-uv sync --directory services/mcp-server
-```
-
-### Run web chatbot shell
-
-```bash
-pnpm --filter web dev
-```
-
-### Run MCP server shell
-
-```bash
-uv run --directory services/mcp-server mcp-server
-```
-
-## AI Elements note
-
-This scaffold uses Next.js + React and includes a helper script to add AI Elements components with the official CLI:
-
-```bash
-pnpm --filter web add:ai-elements
-```
-
-This will prompt you to add an initial component (configured for `message`).
+- [Getting started](./docs/getting-started.md)
+- [Package reference](./docs/reference.md)
+- [Repository decisions](./docs/architecture.md)
