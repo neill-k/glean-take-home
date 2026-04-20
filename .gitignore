@@ -1,0 +1,19 @@
+# python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+.pytest_cache/
+
+# local env files
+.env
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+
+# logs
+logs/
+
+# claude local
+.claude/
